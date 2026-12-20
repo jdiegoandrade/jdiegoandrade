@@ -1,6 +1,6 @@
 # Olá, meu nome é Diego 👋
 
-### 📊 Especialista em Logística de Distribuição | Data Analytics & Business Intelligence
+### 📊 Especialista em Logística | Data Analytics & Business Intelligence
 
 Minha missão é transformar a complexidade da cadeia de suprimentos em inteligência de negócio. Utilizo modelos estatísticos para traduzir números brutos em decisões de alto impacto.
  
@@ -9,7 +9,7 @@ Minha missão é transformar a complexidade da cadeia de suprimentos em intelig�
 
 ### 🚀 Sobre Mim
 - 🚛 *Background:* 16 anos de experiência em logística, focado em otimização de fluxos e distribuição.
-- 🎓 *Formação:* Certificado *Google Data Analytics* e cursando Pós-graduação em *Estatística Aplicada*.
+- 🎓 *Formação:* Certificado *Google Data Analytics*, especialista em *Estatística Aplicada* e cursando Pós-graduação em *Ciência de Dados*.
 - 🛠️ *Foco Atual:* Domínio de *SQL* e *Power BI*.
 - 🌱 *Explorando:* Iniciando os primeiros passos em *Python* e *R* para análise estatística avançada.
 
